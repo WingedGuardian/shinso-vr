@@ -1,0 +1,28 @@
+{
+  "CommonLibSSE-NG": {
+    "commit": "94faaed0c60eddd8347767f2d4d29a97c93bde8c",
+    "reference_zip_sha256": "0f5b98d89ba0dc20a2596156e9a37d70e04fdd311ecda2c6cd60773b93cd3ada",
+    "license": "GPL-3.0-or-later with exceptions",
+    "repository": "https://github.com/alandtse/CommonLibSSE-NG"
+  },
+  "fmt": {
+    "version": "12.2.0",
+    "license": "MIT"
+  },
+  "spdlog": {
+    "version": "1.17.0",
+    "license": "MIT"
+  },
+  "directxmath": {
+    "version": "jun2026",
+    "license": "MIT"
+  },
+  "directxtk": {
+    "version": "may2026",
+    "license": "MIT"
+  },
+  "rapidcsv": {
+    "version": "8.99",
+    "license": "BSD-3-Clause"
+  }
+}

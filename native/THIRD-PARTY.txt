@@ -1,0 +1,38 @@
+ShinsoNative native distribution notices
+
+CommonLibSSE NG — alandtse, CharmedBaryon, Ryan-rsm-McKenzie and contributors.
+Pinned reference commit 94faaed0c60eddd8347767f2d4d29a97c93bde8c, with the
+actual local build source/CMake snapshot. GPL-3.0-or-later with the supplied
+exceptions; original MIT notices for older portions are also retained.
+https://github.com/alandtse/CommonLibSSE-NG
+
+PLANCK and HIGGS — adamhynek and contributors.
+Published revision 1 ABI declarations were adapted into planck_interface.hpp
+and higgs_interface.hpp; original API comments are retained. GPL-3 license text
+is supplied as COPYING.txt. Their complete mod DLLs are separate requirements,
+not bundled implementations. Sources:
+https://github.com/adamhynek/activeragdoll
+https://github.com/adamhynek/higgs
+
+Valve OpenVR API headers — Valve Corporation. BSD-style terms in
+licenses/OpenVR.txt. The bundled SDK uses the exact captured header.
+https://github.com/ValveSoftware/openvr
+
+fmt 12.2.0 — Victor Zverovich and contributors. MIT; licenses/fmt.txt.
+spdlog 1.17.0 — Gabi Melman and contributors. MIT; licenses/spdlog.txt.
+DirectXMath jun2026 and DirectXTK may2026 — Microsoft Corporation.
+MIT; licenses/directxmath.txt and licenses/directxtk.txt.
+rapidcsv 8.99 — Kristofer Berggren. BSD-3-Clause; licenses/rapidcsv.txt.
+
+The dependency directories contain their source and original notices;
+vcpkg SPDX provenance is retained under licenses/. SPDX files describe the
+local dependency packages and are not a claim that every optional upstream
+SDK feature is part of this build. REX, Xbyak, SDK tests and patch-safety fetch
+are disabled in the documented VR-only library build.
+
+Windows/Visual C++ runtime and toolchain, CMake, Python, the game, SKSEVR and
+the VR Address Library are obtained separately. No game executable, data,
+address database, private audio, other mod DLL or save is in this source ZIP.
+
+This source redistribution choice does not change the separate mod assets'
+licenses or convey rights to third-party private audio.

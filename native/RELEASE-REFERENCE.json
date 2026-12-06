@@ -1,0 +1,10 @@
+{
+ "plugin_info": 22,
+ "get_version": 4,
+ "file_version": "6.8.0.0",
+ "released_dll_sha256": "013e6047bda68ca3017f19880d9007c1f31222908e4104bfd657ed8ced699c34",
+ "standalone_source_build_dll_sha256": "dd139a59109479cf5b7c1536566a967bde66088f65cf8576278ff73de5ebabee",
+ "native_sources_match_released_build": true,
+ "offline_suites": 19,
+ "bit_identical_rebuild_claimed": false
+}

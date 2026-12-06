@@ -1,0 +1,9 @@
+ShinsoNative native source, tests, build adapters and native declaration
+Copyright (c) 2026 WingedGuardian and contributors.
+
+Licensed under GNU GPL version 3 or, at your option, any later version.
+See licenses/GPL-3.0.txt. The Modding and Linking Exceptions reproduced in
+licenses/CommonLibSSE-EXCEPTIONS.md also apply to WingedGuardian's native
+contributions. Third-party portions retain their own notices and terms.
+No warranty. This notice does not relicense the separate plugin, meshes,
+audio or other mods.

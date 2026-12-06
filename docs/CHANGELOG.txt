@@ -1,0 +1,76 @@
+SHINSO — KAMISHINI NO YARI — CHANGELOG
+
+2.1
+
+Bankai
+- The extended blade now makes physical contact almost immediately instead of after a short delay.
+- While the blade is extended, Shinso lowers HIGGS's weapon-collision delay to 0.1 seconds.
+- Your own HIGGS setting is restored when the blade retracts and when Bankai ends.
+- The faster contact needs HIGGS 1.10.4 or newer; older HIGGS versions keep their normal delay.
+- The opening slash now sweeps left to right.
+- The opening slash now starts close and wide, then travels outward and thins into a far, thin line.
+
+Other
+- ShinsoNative updated to 6.8; its full source is a separate download (GPL-3.0).
+- The 2.0 Bankai timer files still work with 2.1.
+
+2.0 (changes since 1.0)
+
+New
+- Added ShinsoNative, an included SKSE plugin that runs Bankai, Buto Renjin, the blade trigger and Shikai natively.
+- ShinsoNative's full source is a separate download (GPL-3.0).
+- New requirements: PapyrusUtil (VR file), Papyrus Ini Manipulator, and PLANCK 0.8.0 or newer.
+
+Bankai
+- The release now freezes everyone around you and flings them all the moment time resumes, nearest first.
+- Removed the delayed one-by-one launches after the release.
+- The blade now extends and retracts straight off the trigger, removing most of the old delay.
+- PLANCK's melee hit thresholds now open just before the blade extends and are restored when it retracts.
+- PLANCK settings are read once per Bankai from your own activeragdoll.ini.
+- A failed PLANCK settings restore is now retried.
+- Distant blade hits play a confirmation sound.
+- Added optional controller rumble on distant blade hits.
+- Long-range hits still in progress are cancelled when the blade retracts.
+
+Buto Renjin
+- Damage, blood and knockback now run natively, with steady damage even when the game is busy.
+- Kills are credited to you.
+- Corpses in the lane keep bleeding and get knocked around.
+- Heavier enemies stagger instead of being flung.
+- The lane now reaches 3500 units.
+- Added a generic Buto Renjin sound for players without the Bleach audio.
+- Removed the experimental ambient slash sounds.
+
+Shikai
+- Casts are handled natively, so one cast fires one blast.
+- Enemies right next to you are pushed back when you cast.
+- Removed a height check that could cancel a cast.
+- The blast's collision radius is now 48 (was 32).
+- The blast can no longer hit you.
+
+Korose
+- Korose now picks the marked foe closest to your aim, falling back to the nearest marked foe.
+
+Fixes
+- Physical blade hits now apply bleed and the hit cooldown (both were silently missing in 1.0).
+- The mod no longer replaces the vanilla Blades sword's mesh and textures game-wide.
+- All Shinso meshes and textures now live under their own shinso folders.
+- Fixed a duplicate record ID shared by the sealed sword and an unused explosion.
+- Fixed broken internal record references in the plugin.
+- Power unlocks are now verified and retried, so a missed unlock recovers on its own.
+- Fixed a JCE weather script property binding.
+
+Diagnostics
+- Logging is quiet by default; detailed logging can be enabled in SKSE/Plugins/ShinsoNative.ini.
+- The ShinsoNative log now starts fresh each launch.
+
+Optional files
+- The 10-minute and unlimited Bankai timer files have been rebuilt for 2.0.
+- The 1.0 timer files are not compatible with 2.0; do not use them.
+
+Compatibility
+- Added Physical Collision VR instructions (PCVR-COMPATIBILITY.txt).
+- Added an Immersive Weapon Penetration VR note: keep its stab effort at 100%.
+
+1.0
+- Initial release.

@@ -1,0 +1,23 @@
+SHINSO — Kamishini no Yari — CREDITS
+====================================
+
+ap05 — original "Judgement Cut End"
+    Shinso's Bankai activation uses ap05's Judgement Cut End dimensional-slash
+    effect. The bundled effect mesh (meshes\shinso\ShinsoJCEBigSlash.nif) is
+    derived from ap05's JCE slash geometry, and references JCE's own effect
+    textures (provided by the required Judgement Cut End - ap05's Remake mod).
+    Thanks to ap05 for the original effect.
+
+WingedGuardian — Judgement Cut End VR port and Shinsou integration
+    The VR port is a required dependency of this mod.
+
+Bethesda — some sound effects are derived from base-game Skyrim audio,
+    re-encoded and shipped under custom paths as generic defaults.
+
+Concept / character: Gin Ichimaru and "Kamishini no Yari" are from Tite Kubo's
+    BLEACH. This is a free, non-commercial fan mod. No copyrighted BLEACH audio
+    is distributed with this mod (voice lines ship silent; users supply their own).
+
+Buto public sound fallback: composed from Skyrim - Sounds.bsa,
+sound/fx/wpn/swing/blade/medium/fx_swing_blade_medium_01.wav.
+Private BLEACH audio is not included; optional loose audio takes precedence.

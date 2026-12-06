@@ -1,0 +1,35 @@
+PHYSICAL COLLISION VR — SHINSO EXTENDED BLADES
+
+Physical Collision VR is optional. If installed, exclude only these two names
+from PCVR's physical weapon collision:
+  Shinso (Extended)
+  Kamishini no Yari (Extended)
+
+With Skyrim VR closed, edit your effective:
+  Data/SKSE/Plugins/PhysicalCollisionVR.ini
+
+Under the existing [Weapons] section, APPEND these entries to the existing
+comma-separated sExcludedWeapons value:
+  shinso (extended), kamishini no yari (extended)
+
+If you have no existing exclusions, the line is:
+  sExcludedWeapons = shinso (extended), kamishini no yari (extended)
+
+Example with an existing exclusion:
+  sExcludedWeapons = pickaxe, shinso (extended), kamishini no yari (extended)
+
+Keep the setting in [Weapons]; do not add a second copy or replace your whole
+PCVR INI. In a mod manager, edit the INI that actually wins the file conflict.
+Restart Skyrim VR after the edit. This Shinso package does not install a PCVR
+INI, remap controls, claim a hand through PCVR's API, or require PCVR.
+
+PCVR also offers an Excluded items/held-item action. With the actual Extended
+form drawn in your right hand, use its right-hand exclusion control, then
+verify the saved sExcludedWeapons list. Menu labels differ by PCVR version.
+For translated weapon names, use that action or the actual localized names.
+Name matching uses partial names: do not enter just "shinso" or "kamishini",
+which would also exclude the ordinary blade. Keep the two Extended names.
+
+The exclusion removes PCVR's world-contact response for those forms. Shinso
+still needs HIGGS/PLANCK for its existing actor contact. It is not a promise
+to eliminate the cost of the long collision shape or all other mods' effects.
